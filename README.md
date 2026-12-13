@@ -34,7 +34,7 @@ Melalui kombinasi **Machine Learning (TensorFlow/Keras)**, **Skill Gap Analysis*
 CareerLens dibangun menggunakan arsitektur berbasis layanan (*service-oriented architecture*) yang memisahkan Frontend, Backend REST API, Database, AI Inference Service, Email Service, dan Analytics Dashboard.
 
 <p align="center">
-  <img src="Document/images/arch_diagram.png" alt="System Architecture" width="720">
+  <img src="FS_WEB_DEV/web-app/frondend/assets/arch_diagram.png" alt="System Architecture" width="720">
 </p>
 
 | Layer | Teknologi |
