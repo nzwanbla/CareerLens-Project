@@ -11,7 +11,7 @@ const ResultFooter = () => {
         <div>
           <h4 className="font-bold text-[#030B26] mb-4 text-sm tracking-wider uppercase">Credits</h4>
           <p className="text-slate-500 text-sm leading-relaxed pr-4">
-            Aplikasi ini dikembangkan oleh Tim CareerLens sebagai proyek akhir (Capstone Project). Kami berdedikasi untuk membantu generasi muda menemukan jalur karir dan peta jalan belajar terbaik.
+            CareerLens adalah platform rekomendasi karier berbasis AI yang membantu mahasiswa, fresh graduate, dan pencari kerja menemukan jalur karier, skill gap, serta peta jalan belajar yang terpersonalisasi.
           </p>
         </div>
 
@@ -21,13 +21,13 @@ const ResultFooter = () => {
           <ul className="space-y-3 text-slate-500 text-sm mb-3">
             <li className="flex items-center gap-3">
               <FiGithub size={18} /> 
-              <a href="https://github.com/pytaa/CareerLens" target="_blank" rel="noopener noreferrer" className="hover:text-[#030B26] hover:underline transition-colors">
+              <a href="https://github.com/nzwanbla/CareerLens-Project.git" target="_blank" rel="noopener noreferrer" className="hover:text-[#030B26] hover:underline transition-colors">
                 GitHub Repository
               </a>
             </li>
           </ul>
           <p className="text-xs text-slate-400 leading-relaxed">
-            <strong>Privacy Notice:</strong> Data analisis bersifat khusus untuk sesi Anda. Email hanya digunakan untuk pengiriman laporan PDF atas persetujuan Anda. Gunakan tombol <em>Reset Data</em> untuk menghapus hasil sesi ini.
+            <strong>Privacy Notice:</strong> Hasil analisis diproses untuk sesi Anda atau tersimpan otomatis jika Anda masuk akun. Email hanya digunakan untuk pengiriman laporan PDF atas persetujuan Anda.
           </p>
         </div>
 
